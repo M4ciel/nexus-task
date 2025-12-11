@@ -1,0 +1,11 @@
+flask
+flask-sqlalchemy
+flask-cors
+flask-limiter
+psycopg2-binary
+pydantic
+flasgger
+pytest
+flask-caching
+redis
+ruff
